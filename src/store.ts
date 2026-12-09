@@ -57,7 +57,7 @@ export function starterTasks(): Task[] {
   return [
     make('Drag me to "In progress"', 'Cards can be dragged between columns and reordered.', 'todo', 'high', 1000),
     make('Click a card to edit it', 'Change the title, description or priority.', 'todo', 'medium', 2000),
-    make('Add your own task', 'Use the + button at the bottom of any column.', 'todo', 'low', 3000),
+    make('Add your own task', 'Use “Add task” under any column, or press N.', 'todo', 'low', 3000),
     make('Design the database schema', 'Tasks table with Row Level Security.', 'doing', 'high', 1000),
     make('Set up the project', 'Vite, React, TypeScript, Supabase.', 'done', 'medium', 1000),
   ]

@@ -18,7 +18,7 @@ export default function App() {
     return () => data.subscription.unsubscribe()
   }, [])
 
-  if (!ready) return <div className="center muted">Loading…</div>
+  if (!ready) return <div className="grid min-h-screen place-items-center font-mono text-[12px] text-mute">loading…</div>
 
   // Local demo mode: no Supabase keys configured.
   if (!supabase) return <Board store={localStore()} userLabel="Local demo" onSignOut={null} />

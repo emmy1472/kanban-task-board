@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/authscreen.tsx","./src/board.tsx","./src/taskdialog.tsx","./src/kanban.test.ts","./src/kanban.ts","./src/main.tsx","./src/store.ts","./src/vite-env.d.ts"],"version":"5.9.3"}
+{"root":["./src/app.tsx","./src/authscreen.tsx","./src/board.tsx","./src/taskpanel.tsx","./src/kanban.test.ts","./src/kanban.ts","./src/main.tsx","./src/store.ts","./src/ui.tsx","./src/vite-env.d.ts"],"version":"5.9.3"}
